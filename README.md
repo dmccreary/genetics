@@ -48,24 +48,32 @@ cd genetics
 
 ### Install Dependencies
 
+This site builds with both MkDocs Material and [Zensical](https://zensical.org/),
+the Rust-based successor to MkDocs from the Material for MkDocs team. Use
+separate environments for the two (their `pymdown-extensions` requirements
+conflict):
+
 ```bash
-pip install mkdocs mkdocs-material
+pip install mkdocs mkdocs-material   # mkdocs env
+pip install zensical                 # separate zensical env
 ```
 
 ### Build and Serve Locally
 
 ```bash
-mkdocs build
-mkdocs serve
+zensical build
+zensical serve
 ```
 
-Open your browser to `http://localhost:8000`.
+Open your browser to `http://localhost:8000`. `mkdocs build --strict` remains
+the authoritative link/nav checker.
 
 ### Deploy to GitHub Pages
 
-```bash
-mkdocs gh-deploy
-```
+Deployment is automatic: pushing to `main` triggers
+`.github/workflows/docs.yml`, which runs `zensical build --clean` and
+publishes `site/` via GitHub Pages (Actions-based deployment, not
+`mkdocs gh-deploy`).
 
 ## Repository Structure
 
