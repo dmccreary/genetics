@@ -2,6 +2,7 @@
 
 [![MkDocs](https://img.shields.io/badge/Made%20with-MkDocs-526CFE?logo=materialformkdocs)](https://www.mkdocs.org/)
 [![Material for MkDocs](https://img.shields.io/badge/Material%20for%20MkDocs-526CFE?logo=materialformkdocs)](https://squidfunk.github.io/mkdocs-material/)
+[![Zensical](https://img.shields.io/badge/Also%20builds%20with-Zensical-1a1a2e)](https://zensical.org)
 [![GitHub Pages](https://img.shields.io/badge/View%20on-GitHub%20Pages-blue?logo=github)](https://dmccreary.github.io/genetics/)
 [![Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-DA7857?logo=anthropic)](https://claude.ai/code)
 [![Claude Skills](https://img.shields.io/badge/Uses-Claude%20Skills-DA7857?logo=anthropic)](https://github.com/dmccreary/ibook-skills)
@@ -15,7 +16,7 @@ Visit the interactive textbook at: [https://dmccreary.github.io/genetics/](https
 
 An interactive intelligent textbook for Genetics with a focus on analysis, genomics, and modern inference.
 
-This is an interactive, AI-assisted intelligent textbook built with MkDocs and the Material theme. It is organized around a learning graph of **450 concepts** with explicit prerequisite dependencies, so that no chapter relies on a concept that has not yet been introduced. Content is organized into **18 chapters** and uses Bloom's Taxonomy (2001 revision) to target learning outcomes from remembering through creating.
+This is an interactive, AI-assisted intelligent textbook built with MkDocs and the Material theme (it also builds with [Zensical](https://zensical.org), the Rust-based successor to MkDocs from the same team). It is organized around a learning graph of **450 concepts** with explicit prerequisite dependencies, so that no chapter relies on a concept that has not yet been introduced. Content is organized into **18 chapters** and uses Bloom's Taxonomy (2001 revision) to target learning outcomes from remembering through creating.
 
 The book includes **58 interactive MicroSims**, a glossary of 450 terms, 0 FAQ entries and 0 quiz questions. Whether you are a student, an educator, or a self-learner, everything runs directly in your browser.
 
@@ -109,6 +110,7 @@ This work is licensed under the [Creative Commons Attribution-NonCommercial-Shar
 ## Acknowledgements
 
 - **[MkDocs](https://www.mkdocs.org/)** and **[Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)** - Static site generator and theme
+- **[Zensical](https://zensical.org)** — the Rust-based successor to MkDocs, built by the Material for MkDocs team, which this project also builds with
 - **[vis-network](https://visjs.org/)** - Learning graph visualization
 - **[Claude AI](https://claude.ai)** by Anthropic - AI-assisted content generation
 - **[GitHub Pages](https://pages.github.com/)** - Free hosting
